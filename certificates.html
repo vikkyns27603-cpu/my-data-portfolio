@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vikram Singh - Certifications</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        main {
+            padding-top: 6rem;
+        }
+        /* Style for the active tab */
+        .tab-button.active {
+            background-color: #7c3aed; /* purple-600 */
+            color: white;
+        }
+        /* Hide tab content by default */
+        .tab-pane {
+            display: none;
+        }
+        /* Show active tab content */
+        .tab-pane.active {
+            display: block;
+        }
+    </style>
+</head>
+<body class="bg-slate-900 text-gray-300">
+
+    <!-- Sticky Navigation Bar -->
+    <header class="bg-slate-900/80 backdrop-blur-sm text-white fixed top-0 left-0 w-full z-50 shadow-lg border-b border-slate-700">
+        <nav class="container mx-auto px-4 py-4 flex flex-col sm:flex-row justify-center items-center">
+            <div class="flex space-x-6 sm:space-x-12">
+                <a href="index.html#home" class="text-sm sm:text-base font-semibold hover:text-purple-400 transition-colors duration-300">Home</a>
+                <a href="index.html#about" class="text-sm sm:text-base font-semibold hover:text-purple-400 transition-colors duration-300">About</a>
+                <a href="certificates.html" class="text-sm sm:text-base font-semibold text-purple-400">Certificates</a>
+                <a href="index.html#projects" class="text-sm sm:text-base font-semibold hover:text-purple-400 transition-colors duration-300">Projects</a>
+                <a href="index.html#skills" class="text-sm sm:text-base font-semibold hover:text-purple-400 transition-colors duration-300">Skills</a>
+                <a href="index.html#contact" class="text-sm sm:text-base font-semibold hover:text-purple-400 transition-colors duration-300">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Credentials Section -->
+        <section id="credentials" class="min-h-screen pt-12 pb-16 md:pt-16 md:pb-24 bg-slate-900">
+            <div class="container mx-auto px-6">
+                
+                <div class="text-center mb-12">
+                    <h2 class="text-4xl sm:text-5xl font-extrabold text-white mb-4">Credentials & Certifications</h2>
+                    <p class="text-lg text-gray-400 max-w-2xl mx-auto">An interactive showcase of my hands-on training and professional qualifications.</p>
+                </div>
+
+                <!-- Tab Navigation -->
+                <div class="flex justify-center mb-10 bg-slate-800/60 p-2 rounded-lg max-w-md mx-auto border border-slate-700">
+                    <button data-tab="certificates" class="tab-button active w-1/2 py-2 px-4 text-center font-semibold rounded-md transition-all duration-300">Professional Certificates</button>
+                    <button data-tab="simulations" class="tab-button w-1/2 py-2 px-4 text-center font-semibold rounded-md transition-all duration-300 text-gray-400">Job Simulations</button>
+                </div>
+
+                <!-- Tab Content Panes -->
+                <div id="tab-content">
+                    <!-- Professional Certificates Pane -->
+                    <div id="certificates" class="tab-pane active">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 animate-fade-in">
+                            <!-- Cards for Professional Certificates -->
+                            <div class="bg-slate-800 border border-slate-700 rounded-xl shadow-xl p-6 text-center flex flex-col justify-between transition-all duration-300 hover:border-purple-500 hover:shadow-purple-500/10">
+                                <div>
+                                    <h3 class="text-xl font-bold text-white">Introduction to Career Skills in Data Analytics</h3>
+                                    <p class="text-gray-400 text-sm mt-2">Issued by LinkedIn</p>
+                                </div>
+                                <a href="https://www.linkedin.com/learning/certificates/6578bdec5cddbf84466b2e8e42e67644908b18d365db5fb380430d926ef684b3?trk=share_certificate" target="_blank" class="mt-6 inline-block bg-purple-600 text-white font-semibold py-2 px-5 rounded-full text-sm hover:bg-purple-700 transition-colors duration-300">View Credential</a>
+                            </div>
+                            <div class="bg-slate-800 border border-slate-700 rounded-xl shadow-xl p-6 text-center flex flex-col justify-between transition-all duration-300 hover:border-purple-500 hover:shadow-purple-500/10">
+                                <div>
+                                    <h3 class="text-xl font-bold text-white">Introduction to Generative AI</h3>
+                                    <p class="text-gray-400 text-sm mt-2">Issued by Simplilearn</p>
+                                </div>
+                                <a href="https://www.simplilearn.com/skillup-certificate-landing?token=eyJjb3Vyc2VfaWQiOiIzODA3IiwiY2VydGlmaWNhdGVfdXJsIjoiaHR0cHM6XC9cL2NlcnRpZmljYXRlcy5zaW1wbGljZG4ubmV0XC9zaGFyZVwvODgxMzYxMF85MTkyMjc0MTc1NTU4NTY1MzQwNC5wbmciLCJ1c2VybmFtZSI6InZpa3JhbSBzaW5naCJ9" target="_blank" class="mt-6 inline-block bg-purple-600 text-white font-semibold py-2 px-5 rounded-full text-sm hover:bg-purple-700 transition-colors duration-300">View Credential</a>
+                            </div>
+                            <div class="bg-slate-800 border border-slate-700 rounded-xl shadow-xl p-6 text-center flex flex-col justify-between transition-all duration-300 hover:border-purple-500 hover:shadow-purple-500/10">
+                                <div>
+                                    <h3 class="text-xl font-bold text-white">Introduction to SQL</h3>
+                                    <p class="text-gray-400 text-sm mt-2">Issued by LinkedIn</p>
+                                </div>
+                                <a href="https://www.simplilearn.com/skillup-certificate-landing?token=eyJjb3Vyc2VfaWQiOiIxODExIiwiY2VydGlmaWNhdGVfdXJsIjoiaHR0cHM6XC9cL2NlcnRpZmljYXRlcy5zaW1wbGljZG4ubmV0XC9zaGFyZVwvODg1NTY5OV85MTkyMjc0MTc1NjEzNTE1MDA5Ni5wbmciLCJ1c2VybmFtZSI6bnVsbH0%3D" target="_blank" class="mt-6 inline-block bg-purple-600 text-white font-semibold py-2 px-5 rounded-full text-sm hover:bg-purple-700 transition-colors duration-300">View Credential</a>
+                            </div>
+                            <div class="bg-slate-800 border border-slate-700 rounded-xl shadow-xl p-6 text-center flex flex-col justify-between transition-all duration-300 hover:border-purple-500 hover:shadow-purple-500/10">
+                                <div>
+                                    <h3 class="text-xl font-bold text-white">Power BI Essential Training (2024)</h3>
+                                    <p class="text-gray-400 text-sm mt-2">Issued by LinkedIn</p>
+                                </div>
+                                <a href="https://www.linkedin.com/learning/certificates/9cd473440d60a116c40b99b1364534762daf73097dbb5df01ea9e6fdefe2c485?trk=share_certificate" target="_blank" class="mt-6 inline-block bg-purple-600 text-white font-semibold py-2 px-5 rounded-full text-sm hover:bg-purple-700 transition-colors duration-300">View Credential</a>
+                            </div>
+                            <div class="bg-slate-800 border border-slate-700 rounded-xl shadow-xl p-6 text-center flex flex-col justify-between transition-all duration-300 hover:border-purple-500 hover:shadow-purple-500/10">
+                                <div>
+                                    <h3 class="text-xl font-bold text-white">What is Business Analysis?</h3>
+                                    <p class="text-gray-400 text-sm mt-2">Issued by LinkedIn</p>
+                                </div>
+                                <a href="https://www.linkedin.com/learning/certificates/4497e8add68312e49b4a93f964236bbb887e3894db3a00c4784753d7fed60272" target="_blank" class="mt-6 inline-block bg-purple-600 text-white font-semibold py-2 px-5 rounded-full text-sm hover:bg-purple-700 transition-colors duration-300">View Credential</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Job Simulations Pane -->
+                    <div id="simulations" class="tab-pane">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 animate-fade-in">
+                           <!-- Cards for Job Simulations -->
+                            <div class="bg-slate-800 border border-slate-700 rounded-xl shadow-xl p-6 text-center flex flex-col justify-between transition-all duration-300 hover:border-purple-500 hover:shadow-purple-500/10">
+                                <div>
+                                    <h3 class="text-xl font-bold text-white">Deloitte Data Analytics Job Simulation</h3>
+                                    <p class="text-gray-400 text-sm mt-2">Issued by Forage</p>
+                                </div>
+                                <a href="https://forage-uploads-prod.s3.amazonaws.com/completion-certificates/9PBTqmSxAf6zZTseP/io9DzWKe3PTsiS6GG_9PBTqmSxAf6zZTseP_hCaFhDZe3J3xzkmi5_1755508900175_completion_certificate.pdf" target="_blank" class="mt-6 inline-block bg-purple-600 text-white font-semibold py-2 px-5 rounded-full text-sm hover:bg-purple-700 transition-colors duration-300">View Credential</a>
+                            </div>
+                            <div class="bg-slate-800 border border-slate-700 rounded-xl shadow-xl p-6 text-center flex flex-col justify-between transition-all duration-300 hover:border-purple-500 hover:shadow-purple-500/10">
+                                <div>
+                                    <h3 class="text-xl font-bold text-white">Tata - Data Visualization Job Simulation</h3>
+                                    <p class="text-gray-400 text-sm mt-2">Issued by Forage</p>
+                                </div>
+                                <a href="https://forage-uploads-prod.s3.amazonaws.com/completion-certificates/ifobHAoMjQs9s6bKS/MyXvBcppsW2FkNYCX_ifobHAoMjQs9s6bKS_hCaFhDZe3J3xzkmi5_1755679552885_completion_certificate.pdf" target="_blank" class="mt-6 inline-block bg-purple-600 text-white font-semibold py-2 px-5 rounded-full text-sm hover:bg-purple-700 transition-colors duration-300">View Credential</a>
+                            </div>
+                            <div class="bg-slate-800 border border-slate-700 rounded-xl shadow-xl p-6 text-center flex flex-col justify-between transition-all duration-300 hover:border-purple-500 hover:shadow-purple-500/10">
+                                <div>
+                                    <h3 class="text-xl font-bold text-white">Tata - ESG Job Simulation</h3>
+                                    <p class="text-gray-400 text-sm mt-2">Issued by Forage</p>
+                                </div>
+                                <a href="https://forage-uploads-prod.s3.amazonaws.com/completion-certificates/ifobHAoMjQs9s6bKS/N8Muuhk6XsXgMTeu2_ifobHAoMjQs9s6bKS_hCaFhDZe3J3xzkmi5_1755672542169_completion_certificate.pdf" target="_blank" class="mt-6 inline-block bg-purple-600 text-white font-semibold py-2 px-5 rounded-full text-sm hover:bg-purple-700 transition-colors duration-300">View Credential</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 border-t border-slate-700 text-gray-400 py-6 text-center">
+        <p class="text-sm">&copy; 2025 Vikram Singh. All Rights Reserved.</p>
+    </footer>
+    
+    <script>
+        const tabs = document.querySelectorAll('.tab-button');
+        const tabPanes = document.querySelectorAll('.tab-pane');
+
+        tabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                const target = tab.getAttribute('data-tab');
+
+                // Update button styles
+                tabs.forEach(t => {
+                    t.classList.remove('active');
+                    t.classList.add('text-gray-400');
+                });
+                tab.classList.add('active');
+                tab.classList.remove('text-gray-400');
+
+                // Update content visibility
+                tabPanes.forEach(pane => {
+                    if (pane.id === target) {
+                        pane.classList.add('active');
+                    } else {
+                        pane.classList.remove('active');
+                    }
+                });
+            });
+        });
+
+        // Add a simple fade-in animation effect
+        tailwind.config = {
+            theme: {
+                extend: {
+                    keyframes: {
+                        'fade-in': {
+                            '0%': { opacity: '0', transform: 'translateY(10px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        },
+                    },
+                    animation: {
+                        'fade-in': 'fade-in 0.5s ease-out forwards',
+                    },
+                },
+            },
+        };
+    </script>
+
+</body>
+</html>
+
